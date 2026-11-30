@@ -1,6 +1,7 @@
 // starting strat journey
 // day 1
-// day
+// day 2
+
 
 
 
